@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+h1{
+    text-align: center;
+    margin: 20px;
+    color: #fff;
+    display: flex;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background: #ff676d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.caixa{
+    margin: 50px;
+    max-width: 400px;
+    width: 100%;
+}
+.caixa .pesquisa{
+    position: relative;
+    height: 50px;
+    max-width: 50px;
+    margin: auto;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+#check:checked ~ .pesquisa{
+    max-width: 380px;
+}
+.pesquisa input{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: #fff;
+    font-size: 18px;
+    outline: none;
+    border: none;
+    border-radius: 25px;
+    padding-left: 20px;
+}
+.pesquisa .icones{
+    position: absolute;
+    right: -2px;
+    top: 0%;
+    width: 50px;
+    background: #fff;
+    height: 100%;
+    text-align: center;
+    line-height: 50px;
+    color: #ff676d;
+    font-size: 20px;
+    border-radius: 25px;
+}
+#check:checked ~ .pesquisa .icones{
+    background: #ff676d;
+    color: #fff;
+    width: 60px;
+    border-radius: 0 25px 25px 0;
+}
+#check{
+    display: none;
+}
